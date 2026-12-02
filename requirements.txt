@@ -1,0 +1,4 @@
+ultralytics>=8.4.155,<9
+easyocr>=1.7.2
+huggingface_hub>=0.30
+opencv-python>=4.10
